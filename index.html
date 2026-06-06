@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Missing Facilities Pakistan</title>
+
+<link rel="icon" href="images/favicon.png">
+
+    <link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR START -->
+
+    <nav>
+
+        <h2>Missing Facilities Pakistan</h2>
+
+        <ul>
+
+            <li><a href="index.html">Home</a></li>
+<li><a href="cities.html">Cities</a></li>
+<li><a href="opportunities.html">Opportunities</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- NAVBAR END -->
+
+
+
+    <!-- HERO SECTION START -->
+
+    <section class="hero" id="home">
+
+        <h1>
+            Discover Missing Facilities
+            Across Pakistan
+        </h1>
+
+        <p>
+            Find business opportunities and shortages
+            in different cities of Pakistan.
+        </p>
+
+        <input type="text"
+id="searchInput"
+placeholder="Search Your City">
+
+<button onclick="searchCity()">
+    Explore
+</button>   
+ </section>
+
+    <!-- HERO SECTION END -->
+
+          
+<!-- STATISTICS SECTION START -->
+
+<section class="stats">
+
+    <div class="stat-box">
+
+        <h2>120+</h2>
+
+        <p>Cities Covered</p>
+
+    </div>
+
+
+
+    <div class="stat-box">
+
+        <h2>1500+</h2>
+
+        <p>Missing Facilities</p>
+
+    </div>
+
+
+
+    <div class="stat-box">
+
+        <h2>900+</h2>
+
+        <p>Business Opportunities</p>
+
+    </div>
+
+
+
+    <div class="stat-box">
+
+        <h2>85K+</h2>
+
+        <p>Community Votes</p>
+
+    </div>
+
+</section>
+
+<!-- STATISTICS SECTION END -->
+           
+
+<!-- COMMUNITY SECTION START -->
+
+<section class="community">
+
+    <h2>Community Feedback</h2>
+
+    <p>
+        Tell us what facilities are missing
+        in your city.
+    </p>
+
+    <div class="feedback-box">
+
+        <label>
+            <input type="radio" name="facility">
+            Study Spaces
+        </label>
+
+        <label>
+            <input type="radio" name="facility">
+            Women Transport
+        </label>
+
+        <label>
+            <input type="radio" name="facility">
+            Water Facilities
+        </label>
+
+        <label>
+            <input type="radio" name="facility">
+            Healthcare
+        </label>
+
+        <label>
+            <input type="radio" name="facility">
+            Waste Management
+        </label>
+
+        <button onclick="submitFeedback()">
+    Submit Feedback
+</button>
+
+    </div>
+
+</section>
+
+<!-- COMMUNITY SECTION END -->
+
+<!-- MAP SECTION START -->
+
+<section class="map-section" data-aos="fade-right">
+
+    <h2>Pakistan Facilities Map</h2>
+
+    <p>
+        Explore cities and discover missing facilities
+        across Pakistan.
+    </p>
+
+    <div class="map-container">
+
+        <img src="images/pakistan-map.png">
+
+    </div>
+
+</section>
+
+<!-- MAP SECTION END -->
+
+<!-- UNIQUE SECTION START -->
+
+<section class="unique" data-aos="fade-left">
+
+    <h2>Why Is This Idea Unique?</h2>
+
+    <div class="unique-container">
+
+        <div class="unique-box">
+
+            <h3>Solves Real Problems</h3>
+
+            <p>
+                Identifies actual missing facilities
+                in cities instead of random business ideas.
+            </p>
+
+        </div>
+
+
+
+        <div class="unique-box">
+
+            <h3>Supports Small Cities</h3>
+
+            <p>
+                Focuses not only on big cities but also
+                underserved areas of Pakistan.
+            </p>
+
+        </div>
+
+
+
+        <div class="unique-box">
+
+            <h3>Business Opportunities</h3>
+
+            <p>
+                Helps entrepreneurs discover profitable
+                startup ideas based on real demand.
+            </p>
+
+        </div>
+
+
+
+        <div class="unique-box">
+
+            <h3>Community Driven</h3>
+
+            <p>
+                Users can share feedback about facilities
+                missing in their cities.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- UNIQUE SECTION END -->
+
+        
+<!-- TRENDING SECTION START -->
+
+<section class="trending">
+
+    <h2>Top Trending Facilities</h2>
+
+    <p>
+        Most searched and demanded facilities
+        across Pakistan.
+    </p>
+
+    <div class="trending-container">
+
+        <div class="trend-card">
+
+            <h3>Study Cafes</h3>
+
+            <span>95% Demand</span>
+
+        </div>
+
+
+
+        <div class="trend-card">
+
+            <h3>Women Transport</h3>
+
+            <span>92% Demand</span>
+
+        </div>
+
+
+
+        <div class="trend-card">
+
+            <h3>Smart Parking</h3>
+
+            <span>88% Demand</span>
+
+        </div>
+
+
+
+        <div class="trend-card">
+
+            <h3>Water Filtration</h3>
+
+            <span>90% Demand</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TRENDING SECTION END -->
+
+        
+<!-- FAQ SECTION START -->
+
+<section class="faq">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-box">
+
+        <h3>
+            What is Missing Facilities Pakistan?
+        </h3>
+
+        <p>
+            It is a digital platform that helps identify
+            missing facilities and business opportunities
+            across Pakistan.
+        </p>
+
+    </div>
+
+
+
+    <div class="faq-box">
+
+        <h3>
+            How does this platform help entrepreneurs?
+        </h3>
+
+        <p>
+            It provides insights about facilities
+            that are highly demanded in specific cities.
+        </p>
+
+    </div>
+
+
+
+    <div class="faq-box">
+
+        <h3>
+            Can users submit feedback?
+        </h3>
+
+        <p>
+            Yes, users can share problems and suggest
+            missing facilities in their areas.
+        </p>
+
+    </div>
+
+
+
+    <div class="faq-box">
+
+        <h3>
+            Is this platform focused only on big cities?
+        </h3>
+
+        <p>
+            No, it also focuses on small and underserved
+            cities of Pakistan.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FAQ SECTION END -->
+
+<!-- FOOTER SECTION START -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+
+            <h2>Missing Facilities Pakistan</h2>
+
+            <p>
+                Helping entrepreneurs discover
+                missing facilities and business
+                opportunities across Pakistan.
+            </p>
+
+        </div>
+
+
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+<li><a href="cities.html">Cities</a></li>
+<li><a href="opportunities.html">Opportunities</a></li>
+<li><a href="about.html">About</a></li>
+
+            </ul>
+
+        </div>
+
+
+
+        <div class="footer-box">
+
+            <h3>Contact</h3>
+
+            <p>Email: info@mfpakistan.com</p>
+
+            <p>Phone: +92 300 1234567</p>
+
+            <p>Pakistan</p>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2025 Missing Facilities Pakistan.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+
+AOS.init();
+
+</script>
+
+<!-- BACK TO TOP BUTTON -->
+
+<button id="topBtn">
+
+↑
+
+</button>
+       
+</body>
+</html>
+
+<!-- FOOTER SECTION END -->
+
+
+
